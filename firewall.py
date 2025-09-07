@@ -1,6 +1,3 @@
-# Install dependency first:
-# pip install scapy
-
 from scapy.all import sniff, IP, TCP, UDP
 
 BLOCKED_IPS = ["192.168.1.100"]
